@@ -1,0 +1,1 @@
+Read CSV cron fields from stdin and emit the next matching minute as compact JSON. Empty input emits an empty list.
